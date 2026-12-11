@@ -1,0 +1,11 @@
+body { font-family: Georgia, "Times New Roman", serif; font-size: 18px; line-height: 1.6; color: #ffffff; background: #112e51; margin: 0; }
+main { max-width: 700px; margin: 0 auto; padding: 40px 20px; }
+h1 { font-size: 2rem; margin: 0 0 16px; }
+h2 { font-size: 1.2rem; margin: 28px 0 6px; }
+p, li { margin: 0 0 12px; }
+a { color: #ffffff; }
+img { max-width: 100%; height: auto; display: block; margin: 24px 0 6px; border-radius: 4px; }
+.credit { font-size: 15px; color: #dfe1e2; }
+.links { margin-top: 40px; }
+.button { display: inline-block; font-size: 15px; padding: 6px 12px; margin-right: 8px; border: 1px solid #ffffff; border-radius: 4px; text-decoration: none; color: #ffffff; }
+.button:hover, .button:focus { background: #ffffff; color: #112e51; }
